@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人中心 - 书循环</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="profile">
+
+  <header class="site-header">
+    <div class="logo">书循环</div>
+    <nav>
+      <a href="profile.html" class="active">个人中心</a>
+      <a href="login.html">登录</a>
+      <a href="register.html">注册</a>
+    </nav>
+  </header>
+
+  <main class="auth-wrap">
+    <section class="auth-card profile-card">
+      <h1>个人中心</h1>
+      <p class="sub">当前登录用户信息</p>
+
+      <div class="profile-row">
+        <span>用户名</span>
+        <strong id="profileUsername">-</strong>
+      </div>
+      <div class="profile-row">
+        <span>学号/邮箱</span>
+        <strong id="profileAccount">-</strong>
+      </div>
+      <div class="profile-row">
+        <span>注册时间</span>
+        <strong id="profileCreatedAt">-</strong>
+      </div>
+      <div class="profile-row">
+        <span>已发布书籍</span>
+        <strong id="profilePublished">0</strong>
+      </div>
+
+      <button type="button" id="logoutBtn" class="primary logout">退出登录</button>
+      <p class="switch">返回 <a href="login.html">登录页</a></p>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

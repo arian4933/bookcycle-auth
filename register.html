@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>用户注册 - 书循环</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="register">
+
+  <header class="site-header">
+    <div class="logo">书循环</div>
+    <nav>
+      <a href="login.html">登录</a>
+      <a href="register.html" class="active">注册</a>
+    </nav>
+  </header>
+
+  <main class="auth-wrap">
+    <section class="auth-card">
+      <h1>用户注册</h1>
+      <p class="sub">校园二手书交易平台</p>
+
+      <form id="registerForm" novalidate>
+        <div class="field">
+          <label for="username">用户名</label>
+          <input id="username" name="username" type="text" maxlength="16"
+                 autocomplete="username" placeholder="3-16位字母、数字、下划线">
+          <p class="hint" id="usernameHint"></p>
+        </div>
+
+        <div class="field">
+          <label for="account">学号/邮箱</label>
+          <input id="account" name="account" type="text" maxlength="40"
+                 placeholder="6-20位学号或有效邮箱">
+          <p class="hint" id="accountHint"></p>
+        </div>
+
+        <div class="field">
+          <label for="password">密码</label>
+          <div class="input-row">
+            <input id="password" name="password" type="password" maxlength="32"
+                   autocomplete="new-password" placeholder="至少8位，含字母和数字">
+            <button type="button" class="ghost" data-toggle="password">显示</button>
+          </div>
+          <div class="strength">
+            <span id="strengthBar"></span>
+          </div>
+          <p class="hint" id="passwordHint"></p>
+        </div>
+
+        <div class="field">
+          <label for="confirmPassword">确认密码</label>
+          <div class="input-row">
+            <input id="confirmPassword" name="confirmPassword" type="password" maxlength="32"
+                   autocomplete="new-password" placeholder="再次输入密码">
+            <button type="button" class="ghost" data-toggle="confirmPassword">显示</button>
+          </div>
+          <p class="hint" id="confirmPasswordHint"></p>
+        </div>
+
+        <label class="check">
+          <input type="checkbox" id="agree">
+          我已阅读并同意《用户协议》
+        </label>
+
+        <button type="submit" id="registerBtn" class="primary">注册</button>
+        <p id="formMessage" class="form-message" role="status"></p>
+        <p class="switch">已有账号？<a href="login.html">去登录</a></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>用户登录 - 书循环</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login">
+
+  <header class="site-header">
+    <div class="logo">书循环</div>
+    <nav>
+      <a href="login.html" class="active">登录</a>
+      <a href="register.html">注册</a>
+    </nav>
+  </header>
+
+  <main class="auth-wrap">
+    <section class="auth-card">
+      <h1>用户登录</h1>
+      <p class="sub">校园二手书交易平台</p>
+
+      <form id="loginForm" novalidate>
+        <div class="field">
+          <label for="loginAccount">用户名/学号/邮箱</label>
+          <input id="loginAccount" name="loginAccount" type="text" maxlength="40"
+                 autocomplete="username" placeholder="请输入用户名、学号或邮箱">
+        </div>
+
+        <div class="field">
+          <label for="loginPassword">密码</label>
+          <div class="input-row">
+            <input id="loginPassword" name="loginPassword" type="password" maxlength="32"
+                   autocomplete="current-password" placeholder="请输入密码">
+            <button type="button" class="ghost" data-toggle="loginPassword">显示</button>
+          </div>
+        </div>
+
+        <label class="check">
+          <input type="checkbox" id="rememberAccount">
+          记住账号
+        </label>
+
+        <button type="submit" id="loginBtn" class="primary">登录</button>
+        <p id="formMessage" class="form-message" role="status"></p>
+        <p class="switch">没有账号？<a href="register.html">去注册</a></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>
